@@ -1,11 +1,9 @@
 # latticeFE
 Python toolkit for 3D lattice generation and FE-based stiffness analysis.
 Per the MIT license, You are free to use this code as you wish; but please do cite our papers:
+- Rajabi, S., Khodabandeh, A., Sadeghi, M.S. et al. Efficient utilization of remelt strategy for improving relative density and surface integrity to eliminate necessity of performing post-processing of additively manufactured 316L stainless steel. Prog Addit Manuf 10, 309–326 (2025). https://doi.org/10.1007/s40964-024-00624-x
+- Khodabandeh, A., Sayadi, D., Rajabi, S., Khosrojerdi, M., Khajehzadeh, M. and Razfar, M.R., 2024. Surface integrity and fatigue behavior of AISI 4340 steel after hybrid laser-ultrasonic assisted ball burnishing process. Proceedings of the Institution of Mechanical Engineers, Part C: Journal of Mechanical Engineering Science, 238(15), pp.7607-7626. https://doi.org/10.1177/09544062241232236
+- Amirshami, M., Rohani Raftar, O., Rajabi, S. et al. Effects of re-melting on interfacial morphology of 316L/Inconel 625 functionally graded material via innovative platform integrated in selective laser melting. Prog Addit Manuf 10, 5903–5921 (2025). https://doi.org/10.1007/s40964-024-00942-0
+- Sayadi, D., Rajabi, S., Nikouei, S.M. et al. Enhancing corrosion resistance of additive manufactured 316L stainless steel in a physiological environment by remelting strategy for biomedical implants applications. Int J Adv Manuf Technol 141, 1451–1468 (2025). https://doi.org/10.1007/s00170-025-16799-8
 
-M. Sharifi and Ali J. Chamkha, “Optimization of L- and C-shaped enclosures for natural convection flow: Thermal performance and irreversibility analysis by using finite element method in FEniCS”, Heat Transfer (published, https://doi.org/10.1002/htj.70068).
-M. Sharifi et al., “Hydrothermal and entropy generation analysis of mixed convection heat transfer in Couette–Poiseuille flow of a trihybrid nanofluid over a backward-facing step”, International Journal of Thermal Sciences (published, https://doi.org/10.1016/j.ijthermalsci.2025.110283).
-M. Sharifi et al., “Predicting the effective thermal conductivity of nano-encapsulated phase change materials in annular natural convection using a CFD-coupled ML and statistical modeling”, Journal of Energy Storage (published, https://doi.org/10.1016/j.est.2025.119340).
-M. Sharifi, “Investigating the influence of magnetic field on heat transfer in turbulent ferromagnetic fluid over a backward-facing step”, Physics of Fluids (published, https://doi.org/10.1063/5.0244293).
-M. Sharifi, “Effects of various instabilities on heat and mass transfer characteristics and their analysis in practical multidiffusive flow systems: A comprehensive review”, International Communications in Heat and Mass Transfer (published, https://doi.org/10.1016/j.icheatmasstransfer.2025.108685).
-M. Sharifi and N. Rasouli, “A comprehensive review of double diffusive convection: Effects of flow geometries, external forces, and porous media”, International Communications in Heat and Mass Transfer (published, https://doi.org/10.1016/j.icheatmasstransfer.2024.108380).
-Author: Mehran Sharifi M3hranSharifi@aut.ac.ir / M3hranSharifi@gmail.com
+Author: Sajjad Rajabi Email: sajjad.rajabi.aca@gmail.com
